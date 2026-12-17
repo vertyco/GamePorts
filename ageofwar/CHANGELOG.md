@@ -1,5 +1,10 @@
 # Age of War Changelog
 
+## 0.4.2
+
+- The battle music no longer pauses the music, podcast or audiobook a player has on in another app on their phone. On an iPhone, the music is now silent when the phone is switched to silent, like the sound effects, and plays at the volume it has everywhere else instead of at full volume.
+- The battle music is mono, so a phone needs half the memory to play it.
+
 ## 0.4.1
 
 - Fixed thin light lines on units and other art where their parts meet, like the joints on the dino rider.
