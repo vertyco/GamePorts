@@ -1,5 +1,9 @@
 # The Last Stand: Union City Changelog
 
+## 0.1.1
+
+- On phones the sound now starts with the first tap. Before, the first tap didn't count, and on an iPhone the sound could stay off.
+
 ## 0.1.0
 
 First release. The Last Stand: Union City is a side-view zombie survival RPG from Con Artist Games, brought into ActivityHub with its original art and sounds.
