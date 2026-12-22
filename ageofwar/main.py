@@ -21,7 +21,7 @@ class AgeOfWar(commands.Cog):
     """
 
     __author__ = "Vertyco"
-    __version__ = "0.4.2"
+    __version__ = "0.4.3"
 
     def __init__(self, bot: Red):
         super().__init__()

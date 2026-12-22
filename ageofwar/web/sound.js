@@ -47,10 +47,12 @@ export class Sound {
     this.musicAt = 0;
     // The music plays during a battle, like the original's, and only once the player has touched the page
     this.wantMusic = false;
-    // Browsers only allow sound after the player touches the page
+    // Browsers only allow sound after the player touches the page. A finger's pointerdown doesn't count on phones, its
+    // pointerup and touchend do
     const unlock = () => this.unlock();
-    window.addEventListener("pointerdown", unlock);
-    window.addEventListener("keydown", unlock);
+    for (const press of ["pointerdown", "pointerup", "touchend", "keydown"]) {
+      window.addEventListener(press, unlock);
+    }
     document.addEventListener("visibilitychange", () => this.update());
     window.addEventListener("pagehide", () => this.close());
   }
