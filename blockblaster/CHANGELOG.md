@@ -1,5 +1,9 @@
 # Block Blaster Changelog
 
+## 0.2.5
+
+- On phones the sound now starts with the first tap. Before, the first tap didn't count, and on an iPhone the sound could stay off.
+
 ## 0.2.4
 
 - Pixel Pipes vanish once they have given their last cube, as in the original, so the cats can shoot past where they stood. Before, an empty pipe stayed in the way, which made levels like 72 impossible to beat.

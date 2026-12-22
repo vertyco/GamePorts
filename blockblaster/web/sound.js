@@ -270,8 +270,10 @@ async function update() {
 }
 
 export function initSound() {
-  window.addEventListener("pointerdown", unlock);
-  window.addEventListener("keydown", unlock);
+  // A finger's pointerdown doesn't count as touching the page on phones, its pointerup and touchend do
+  for (const press of ["pointerdown", "pointerup", "touchend", "keydown"]) {
+    window.addEventListener(press, unlock);
+  }
   document.addEventListener("visibilitychange", update);
   window.addEventListener("pagehide", close);
 }
