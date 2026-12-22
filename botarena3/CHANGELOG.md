@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- On phones the sound now starts with the first tap. Before, the first tap didn't count, and on an iPhone the sound could stay off.
+
 ## 0.2.0
 
 Needs ActivityHub 0.10.0 or later.

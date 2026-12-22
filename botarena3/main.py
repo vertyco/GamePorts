@@ -28,7 +28,7 @@ class BotArena3(commands.Cog):
     """
 
     __author__ = "Vertyco"
-    __version__ = "0.2.0"
+    __version__ = "0.2.1"
 
     BUSY = "You already have a battle running."
     FIGHT_GONE = "That fight isn't open any more."
